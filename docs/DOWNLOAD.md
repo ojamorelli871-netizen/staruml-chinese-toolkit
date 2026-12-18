@@ -1,6 +1,6 @@
 # 下载与校验
 
-从本仓库 Releases 的 Assets 下载 `staruml-<版本>-<平台>-x64-setup.zip` 和 `SHA256SUMS.txt`。版本与平台必须完全一致；`reference.zip` 仅提供配置资料，没有安装入口。`staruml-repository-source.zip` 可用于审查与重建全部发布包。
+从本仓库 [Releases](https://github.com/ojamorelli871-netizen/staruml-chinese-toolkit/releases) 的 Assets 下载 `staruml-<版本>-<平台>-x64-setup.zip` 和 `SHA256SUMS.txt`。版本与平台必须完全一致；`reference.zip` 仅提供配置资料，没有安装入口。`staruml-repository-source.zip` 可用于审查与重建全部发布包。
 
 Windows PowerShell 执行 `Get-FileHash -Algorithm SHA256 .\所下载的文件.zip`，Linux 执行 `sha256sum 所下载的文件.zip`，比对发布清单。解压后的 `SHA256SUMS.json` 由入口再次验证。清单是完整性证据，不是独立签名。
 

@@ -183,7 +183,7 @@ def main():
     source.update(tree('profiles'))
     source.update(tree('.github'))
     assets.append(dict(archive(output / 'staruml-repository-source.zip', source), kind='source'))
-    (output / 'release-index.json').write_bytes(encoded({'schema': 1, 'version': '0.2.0-rc.1',
+    (output / 'release-index.json').write_bytes(encoded({'schema': 1, 'version': '0.2.0-rc.2',
         'authorization': 'vendor-original', 'manualAcceptance': 'pending-user', 'assets': assets}))
     (output / 'SHA256SUMS.txt').write_text(''.join(a['sha256'] + '  ' + a['filename'] + '\n' for a in assets), encoding='utf-8')
     print(json.dumps({'assets': len(assets), 'sourceFiles': len(source), 'bytes': sum(a['bytes'] for a in assets)}))
