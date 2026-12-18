@@ -6,7 +6,7 @@
 
 ## 下载和开始使用
 
-在本仓库 Releases 选择对应版本、平台、`x64-setup.zip` 的附件。GitHub 的 “Source code” 是开发源码，不是安装配置包。见 [下载校验](docs/DOWNLOAD.md)、[Windows 安装](docs/INSTALL-WINDOWS.md) 或 [Linux 安装](docs/INSTALL-LINUX.md)。
+在本仓库 Releases 选择对应版本、平台、`x64-setup.zip` 的附件。见 [下载校验](docs/DOWNLOAD.md)、[Windows 安装](docs/INSTALL-WINDOWS.md) 或 [Linux 安装](docs/INSTALL-LINUX.md)。
 
 每个 ZIP文件 独立提供汉化工具与精确版本配置，原厂程序按清单从官网取得并校验 SHA-256。不同版本、升级前后、自动与人工测试使用不同配置，不继承已有安装及授权。
 
