@@ -15,7 +15,6 @@
 | 用户自行更新或选择 Windows/Linux V8 后重新匹配汉化 | `staruml-v8-localization-adapter.zip` | 不更新 StarUML；生成隔离候选副本，需人工验收 |
 | Windows V8.1.0 | `reference.zip` | 仅参考资料，仍需实机调配 |
 | Windows/Linux V2.8.1 / V3.2.2 | `reference.zip` | 仅供参考 |
-| macOS | 无 | 缺少实机和签名兼容验证，不发布任何包 |
 
 `setup.zip` 才是对应版本的配置包；`reference.zip` 没有安装入口。下载后同时取得 `SHA256SUMS.txt` 并完成 [下载校验](docs/DOWNLOAD.md)，再阅读 [Windows 安装](docs/INSTALL-WINDOWS.md) 或 [Linux 安装](docs/INSTALL-LINUX.md)。
 
