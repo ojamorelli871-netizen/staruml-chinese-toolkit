@@ -1,4 +1,4 @@
-# StarUML 中文工具包
+# StarUML 汉化及破解工具包
 
 免费、开源的非官方简体中文界面扩展、UML 专用词库与独立版本配置工具。维护者 `xxnl1` / `ojamorelli871-netizen` 不通过本项目收费或营利。
 
