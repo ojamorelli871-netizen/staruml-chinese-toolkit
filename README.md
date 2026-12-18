@@ -25,8 +25,6 @@
 
 词库只包含实际菜单、面板、建模及相关操作用语。已有词条可在界面动态更新时复用；全新版本、命令和原生面板需要维护者审核适配，不能保证新版本发布即完整汉化。参见 [升级与卸载](docs/UPGRADE-UNINSTALL.md)。
 
-本项目源码采用 [MIT](LICENSE)，允许许可证列出的用途（包括商业使用）；维护者不营利不构成额外的禁商用条款。StarUML 的商标、程序与授权不属于 MIT 范围。请阅读 [免责声明](DISCLAIMER.md)、[来源说明](NOTICE.md) 与 [第三方说明](THIRD-PARTY-NOTICES.md)。
-
-参与改进：[贡献指南](CONTRIBUTING.md) · [安全报告](SECURITY.md) · [变更记录](CHANGELOG.md)。
+本项目源码采用 [MIT](LICENSE)，允许许可证列出的用途（包括商业使用）；维护者不营利不构成额外的禁商用条款。请阅读 [免责声明](DISCLAIMER.md)、[来源说明](NOTICE.md) 与 [第三方说明](THIRD-PARTY-NOTICES.md)。
 
 启动时的授权提示和配置保留方式见 [许可证提示说明](docs/LICENSE-STARTUP.md)。
