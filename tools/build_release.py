@@ -24,6 +24,8 @@ UPDATE_CATALOGS = [
 SOURCE = ['.gitignore', '.gitattributes', 'tools/build_release.py', 'tests/test_release.py',
           'tests/test_localization_update.py']
 FORBIDDEN = {'.exe', '.dll', '.asar', '.deb', '.dmg', '.ttf', '.ttc', '.so', '.key', '.pyc', '.log'}
+REMOVED_MACOS_ASSET = re.compile(
+    r'^staruml-\d+\.\d+\.\d+-macos-(?:x64|arm64)-reference\.zip$')
 
 
 def sha(data):
@@ -133,6 +135,13 @@ def main():
         if p.is_symlink() or (p.exists() and getattr(p.lstat(), 'st_file_attributes', 0) & 0x400):
             raise ValueError('Linked output directory')
     output.mkdir(exist_ok=True)
+    # macOS profiles are no longer published because no matching test host is
+    # available. Remove only the exact old filenames produced by this builder.
+    for path in output.iterdir():
+        if path.is_file() and REMOVED_MACOS_ASSET.fullmatch(path.name):
+            if path.is_symlink() or getattr(path.lstat(), 'st_file_attributes', 0) & 0x400:
+                raise ValueError('Linked obsolete asset: ' + path.name)
+            path.unlink()
     docs = {n: read(n) for n in DOCS}
     docs.update(tree('docs'))
     runtime = {n: read(n) for n in RUNTIME}

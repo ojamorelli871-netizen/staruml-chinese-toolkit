@@ -71,8 +71,38 @@ def main():
                     code, detail = run('-m', 'unittest', 'discover', '-s', 'tests',
                                        '-p', 'test_localization_update.py', '-v')
                     assert code == 0, detail
+                    smoke = folder / 'workspace/package-smoke/source'
+                    menu = smoke / 'resources/default/menus/win32.json'
+                    toolbox = smoke / 'extensions/essential/uml/toolbox/uml.json'
+                    menu.parent.mkdir(parents=True)
+                    toolbox.parent.mkdir(parents=True)
+                    (smoke / 'staruml').write_bytes(b'package smoke executable fixture')
+                    menu.write_text(json.dumps({'menu': [
+                        {'label': 'File', 'command': 'project:export-staruml-v7'},
+                        {'label': 'Package Update New Label', 'command': 'fixture:unchanged'}
+                    ]}), encoding='utf-8')
+                    toolbox.write_text(json.dumps([
+                        {'label': 'Class', 'items': [{'label': 'Class', 'type': 'UMLClass'}]}
+                    ]), encoding='utf-8')
+                    source_binary = build.sha((smoke / 'staruml').read_bytes())
+                    code, detail = run('tools/localization_update.py', 'build', str(smoke))
+                    assert code == 0, detail
+                    result = json.loads(detail)
+                    candidate = Path(result['directory'])
+                    translated = json.loads((candidate / menu.relative_to(smoke)).read_text(encoding='utf-8'))
+                    assert translated['menu'][0]['label'] == '文件'
+                    assert translated['menu'][0]['command'] == 'project:export-staruml-v7'
+                    assert translated['menu'][1]['label'] == 'Package Update New Label'
+                    assert translated['menu'][1]['command'] == 'fixture:unchanged'
+                    assert build.sha((candidate / 'staruml').read_bytes()) == source_binary
+                    assert build.sha((smoke / 'staruml').read_bytes()) == source_binary
+                    pending = json.loads((folder / 'workspace/localization-updates/pending-translations.json').read_text(encoding='utf-8'))
+                    assert any(item['source'] == 'Package Update New Label' for item in pending['entries'])
+                    code, detail = run('tools/localization_update.py', 'build', str(smoke))
+                    assert code == 0 and json.loads(detail)['status'] == 'unchanged', detail
                     rows.append({'filename': path.name, 'kind': 'localization-adapter',
                                  'passed': True, 'updatesStarUML': False,
+                                 'freshPackageSmoke': 'passed',
                                  'manualAcceptance': 'required-per-fingerprint'})
                     continue
                 profiles = [n for n in names if n.startswith('profiles/') and n != 'profiles/dependencies.json']
