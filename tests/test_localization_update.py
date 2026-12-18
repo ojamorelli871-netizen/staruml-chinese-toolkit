@@ -159,7 +159,8 @@ class UpdateTests(unittest.TestCase):
         self.assertFalse(outside.exists())
 
     def test_project_on_c_drive_rejected(self):
-        with patch.object(up, 'ROOT', Path('C:/toolkit')):
+        candidate = Path('C:/toolkit') if up.os.name == 'nt' else Path('/mnt/c/toolkit')
+        with patch.object(up, 'ROOT', candidate):
             with self.assertRaisesRegex(ValueError, 'outside C'):
                 up.project_root()
 
