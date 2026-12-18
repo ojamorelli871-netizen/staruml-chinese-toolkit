@@ -17,6 +17,8 @@ import build_release as build
 
 def main():
     index = json.loads((ROOT / 'dist/release-index.json').read_text(encoding='utf-8'))
+    assert not any(asset.get('platform') == 'macos' for asset in index['assets'])
+    assert not list((ROOT / 'profiles/macos').glob('*.json'))
     work = ROOT / 'tests/package-checks'
     work.mkdir(parents=True, exist_ok=True)
     rows = []
