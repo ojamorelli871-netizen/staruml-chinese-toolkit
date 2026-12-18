@@ -1,0 +1,15 @@
+{
+  "_type": "Project", "_id": "local-project", "name": "Export validation",
+  "ownedElements": [{
+    "_type": "UMLModel", "_id": "local-model", "_parent": {"$ref": "local-project"}, "name": "Model",
+    "ownedElements": [{
+      "_type": "UMLClassDiagram", "_id": "local-diagram", "_parent": {"$ref": "local-model"},
+      "name": "Main", "defaultDiagram": true,
+      "ownedViews": [{
+        "_type": "UMLClassView", "_id": "local-view", "_parent": {"$ref": "local-diagram"},
+        "model": {"$ref": "local-class"}, "left": 40, "top": 40, "width": 220, "height": 120,
+        "font": "Arial;13;0", "fillColor": "#ffffff", "lineColor": "#000000", "fontColor": "#000000"
+      }]
+    }, {"_type": "UMLClass", "_id": "local-class", "_parent": {"$ref": "local-model"}, "name": "ValidationClass"}]
+  }]
+}

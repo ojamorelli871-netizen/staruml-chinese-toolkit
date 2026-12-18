@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "version": "4.1.6",
+  "platform": "linux",
+  "status": "supported",
+  "reason": "",
+  "architecture": "x64",
+  "package": {
+    "filename": "StarUML_4.1.6_amd64.deb",
+    "url": "https://staruml.io/api/download/releases-v4/StarUML_4.1.6_amd64.deb",
+    "sha256": "09439da51f1113130b78e5fce3af5e804368b4c36e3d4e33f12d481aa036d73d",
+    "size": 73384924
+  },
+  "launchSwitches": [],
+  "configuration": "workspace/linux/4.1.6/sessions/{manual,automated}",
+  "requirements": [
+    "Python >=3.10",
+    "x64 OS",
+    "Ubuntu 24.04 x64 desktop or WSLg",
+    "apt-get, dpkg-deb, fontconfig, GTK3/Vulkan base libraries",
+    "project-local WenQuanYi Micro Hei and Liberation fonts; see profiles/dependencies.json"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "compatibilityFixes": [
+    "PDF Chinese diagram title uses Unicode-aware canvas text output"
+  ],
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

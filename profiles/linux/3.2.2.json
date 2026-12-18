@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "version": "3.2.2",
+  "platform": "linux",
+  "status": "unsupported",
+  "reason": "V2/V3 未适配当前联合汉化，旧模块检查不等于首次使用通过。",
+  "architecture": "x64",
+  "package": {
+    "filename": "StarUML-3.2.2.AppImage",
+    "url": "https://staruml.io/api/download/releases/StarUML-3.2.2.AppImage",
+    "sha256": "4fa36d795989e8860743694e6ef11ebd6250e06f938843a794b45a1d9e4de774",
+    "size": 101170207
+  },
+  "launchSwitches": [
+    "--disable-gpu"
+  ],
+  "configuration": "workspace/linux/3.2.2/sessions/{manual,automated}",
+  "requirements": [
+    "Python >=3.10",
+    "x64 OS",
+    "Ubuntu 24.04 x64 desktop or WSLg",
+    "apt-get, dpkg-deb, fontconfig, GTK3/Vulkan base libraries",
+    "project-local WenQuanYi Micro Hei and Liberation fonts; see profiles/dependencies.json"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

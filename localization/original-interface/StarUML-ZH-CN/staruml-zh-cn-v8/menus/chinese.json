@@ -1,0 +1,631 @@
+{
+  "menu": [
+    {
+      "id": "zhcn",
+      "label": "中文",
+      "submenu": [
+        {
+          "id": "zhcn.tool",
+          "label": "中文工具箱…",
+          "command": "zhcn:tool"
+        },
+        {
+          "id": "zhcn.lookup",
+          "label": "中英术语查询…",
+          "command": "zhcn:lookup"
+        },
+        {
+          "type": "separator"
+        },
+        {
+          "id": "zhcn.group0",
+          "label": "文件",
+          "submenu": [
+            {
+              "id": "zhcn.action0-0",
+              "label": "新建项目",
+              "command": "application:new"
+            },
+            {
+              "id": "zhcn.action0-1",
+              "label": "打开项目…",
+              "command": "project:open"
+            },
+            {
+              "id": "zhcn.action0-2",
+              "label": "保存",
+              "command": "project:save"
+            },
+            {
+              "id": "zhcn.action0-3",
+              "label": "另存为…",
+              "command": "project:save-as"
+            },
+            {
+              "id": "zhcn.action0-4",
+              "label": "导入模型片段…",
+              "command": "project:import-fragment"
+            },
+            {
+              "id": "zhcn.action0-5",
+              "label": "导出模型片段…",
+              "command": "project:export-fragment"
+            },
+            {
+              "id": "zhcn.action0-6",
+              "label": "导出为 StarUML 7…",
+              "command": "project:export-staruml-v7"
+            },
+            {
+              "id": "zhcn.action0-7",
+              "label": "导出图片…",
+              "command": "project:export-image"
+            },
+            {
+              "id": "zhcn.action0-8",
+              "label": "打印为 PDF…",
+              "command": "project:print-to-pdf"
+            },
+            {
+              "id": "zhcn.action0-9",
+              "label": "偏好设置…",
+              "command": "application:preferences"
+            }
+          ]
+        },
+        {
+          "id": "zhcn.group1",
+          "label": "编辑与查找",
+          "submenu": [
+            {
+              "id": "zhcn.action1-0",
+              "label": "撤销",
+              "command": "edit:undo"
+            },
+            {
+              "id": "zhcn.action1-1",
+              "label": "重做",
+              "command": "edit:redo"
+            },
+            {
+              "id": "zhcn.action1-2",
+              "label": "剪切",
+              "command": "edit:cut"
+            },
+            {
+              "id": "zhcn.action1-3",
+              "label": "复制",
+              "command": "edit:copy"
+            },
+            {
+              "id": "zhcn.action1-4",
+              "label": "粘贴",
+              "command": "edit:paste"
+            },
+            {
+              "id": "zhcn.action1-5",
+              "label": "将图复制为图片",
+              "command": "edit:copy-diagram-as-image"
+            },
+            {
+              "id": "zhcn.action1-6",
+              "label": "全选",
+              "command": "edit:select-all"
+            },
+            {
+              "id": "zhcn.action1-7",
+              "label": "查找…",
+              "command": "find:find"
+            },
+            {
+              "id": "zhcn.action1-8",
+              "label": "快速查找…",
+              "command": "view:quick-find"
+            },
+            {
+              "id": "zhcn.action1-9",
+              "label": "在模型浏览器中选中",
+              "command": "edit:select-in-explorer"
+            },
+            {
+              "id": "zhcn.action1-10",
+              "label": "在图中选中",
+              "command": "edit:select-in-diagram"
+            },
+            {
+              "id": "zhcn.action1-11",
+              "label": "打开子图",
+              "command": "edit:open-sub-diagram"
+            }
+          ]
+        },
+        {
+          "id": "zhcn.group2",
+          "label": "添加 UML 图",
+          "submenu": [
+            {
+              "id": "zhcn.action2-0",
+              "label": "类图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLClassDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-1",
+              "label": "用例图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLUseCaseDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-2",
+              "label": "顺序图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLSequenceDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-3",
+              "label": "活动图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLActivityDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-4",
+              "label": "状态机图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLStatechartDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-5",
+              "label": "包图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLPackageDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-6",
+              "label": "对象图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLObjectDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-7",
+              "label": "组合结构图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLCompositeStructureDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-8",
+              "label": "组件图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLComponentDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-9",
+              "label": "部署图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLDeploymentDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-10",
+              "label": "通信图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLCommunicationDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-11",
+              "label": "定时图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLTimingDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-12",
+              "label": "交互概览图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLInteractionOverviewDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-13",
+              "label": "信息流图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLInformationFlowDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action2-14",
+              "label": "剖面图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "UMLProfileDiagram"
+              }
+            }
+          ]
+        },
+        {
+          "id": "zhcn.group3",
+          "label": "添加其他图",
+          "submenu": [
+            {
+              "id": "zhcn.action3-0",
+              "label": "实体关系图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "ERDDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action3-1",
+              "label": "流程图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "FCFlowchartDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action3-2",
+              "label": "数据流图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "DFDDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action3-3",
+              "label": "思维导图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "MMMindmapDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action3-4",
+              "label": "BPMN 图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "BPMNDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action3-5",
+              "label": "C4 图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "C4Diagram"
+              }
+            },
+            {
+              "id": "zhcn.action3-6",
+              "label": "需求图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "SysMLRequirementDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action3-7",
+              "label": "块定义图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "SysMLBlockDefinitionDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action3-8",
+              "label": "内部块图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "SysMLInternalBlockDiagram"
+              }
+            },
+            {
+              "id": "zhcn.action3-9",
+              "label": "参数图",
+              "command": "factory:create-diagram",
+              "command-arg": {
+                "id": "SysMLParametricDiagram"
+              }
+            }
+          ]
+        },
+        {
+          "id": "zhcn.group4",
+          "label": "格式",
+          "submenu": [
+            {
+              "id": "zhcn.action4-0",
+              "label": "字体…",
+              "command": "format:font"
+            },
+            {
+              "id": "zhcn.action4-1",
+              "label": "填充颜色…",
+              "command": "format:fill-color"
+            },
+            {
+              "id": "zhcn.action4-2",
+              "label": "线条颜色…",
+              "command": "format:line-color"
+            },
+            {
+              "id": "zhcn.action4-3",
+              "label": "直角折线",
+              "command": "format:linestyle-rectilinear"
+            },
+            {
+              "id": "zhcn.action4-4",
+              "label": "斜线",
+              "command": "format:linestyle-oblique"
+            },
+            {
+              "id": "zhcn.action4-5",
+              "label": "圆角折线",
+              "command": "format:linestyle-roundrect"
+            },
+            {
+              "id": "zhcn.action4-6",
+              "label": "曲线",
+              "command": "format:linestyle-curve"
+            },
+            {
+              "id": "zhcn.action4-7",
+              "label": "自动调整大小",
+              "command": "format:auto-resize"
+            },
+            {
+              "id": "zhcn.action4-8",
+              "label": "显示阴影",
+              "command": "format:show-shadow"
+            },
+            {
+              "id": "zhcn.action4-9",
+              "label": "自动换行",
+              "command": "format:word-wrap"
+            },
+            {
+              "id": "zhcn.action4-10",
+              "label": "显示可见性",
+              "command": "format:show-visibility"
+            },
+            {
+              "id": "zhcn.action4-11",
+              "label": "显示类型",
+              "command": "format:show-type"
+            },
+            {
+              "id": "zhcn.action4-12",
+              "label": "显示多重性",
+              "command": "format:show-multiplicity"
+            },
+            {
+              "id": "zhcn.action4-13",
+              "label": "显示操作签名",
+              "command": "format:show-operation-signature"
+            }
+          ]
+        },
+        {
+          "id": "zhcn.group5",
+          "label": "对齐与布局",
+          "submenu": [
+            {
+              "id": "zhcn.action5-0",
+              "label": "置于顶层",
+              "command": "alignment:bring-to-front"
+            },
+            {
+              "id": "zhcn.action5-1",
+              "label": "置于底层",
+              "command": "alignment:send-to-back"
+            },
+            {
+              "id": "zhcn.action5-2",
+              "label": "左对齐",
+              "command": "alignment:align-left"
+            },
+            {
+              "id": "zhcn.action5-3",
+              "label": "水平居中",
+              "command": "alignment:align-center"
+            },
+            {
+              "id": "zhcn.action5-4",
+              "label": "右对齐",
+              "command": "alignment:align-right"
+            },
+            {
+              "id": "zhcn.action5-5",
+              "label": "顶端对齐",
+              "command": "alignment:align-top"
+            },
+            {
+              "id": "zhcn.action5-6",
+              "label": "垂直居中",
+              "command": "alignment:align-middle"
+            },
+            {
+              "id": "zhcn.action5-7",
+              "label": "底端对齐",
+              "command": "alignment:align-bottom"
+            },
+            {
+              "id": "zhcn.action5-8",
+              "label": "水平等间距",
+              "command": "alignment:space-equally-horizontally"
+            },
+            {
+              "id": "zhcn.action5-9",
+              "label": "垂直等间距",
+              "command": "alignment:space-equally-vertically"
+            },
+            {
+              "id": "zhcn.action5-10",
+              "label": "自动布局",
+              "command": "diagram-layout:auto"
+            },
+            {
+              "id": "zhcn.action5-11",
+              "label": "从上到下",
+              "command": "diagram-layout:top-bottom"
+            },
+            {
+              "id": "zhcn.action5-12",
+              "label": "从左到右",
+              "command": "diagram-layout:left-right"
+            }
+          ]
+        },
+        {
+          "id": "zhcn.group6",
+          "label": "视图",
+          "submenu": [
+            {
+              "id": "zhcn.action6-0",
+              "label": "放大",
+              "command": "view:zoom-in"
+            },
+            {
+              "id": "zhcn.action6-1",
+              "label": "缩小",
+              "command": "view:zoom-out"
+            },
+            {
+              "id": "zhcn.action6-2",
+              "label": "实际大小",
+              "command": "view:actual-size"
+            },
+            {
+              "id": "zhcn.action6-3",
+              "label": "适应窗口",
+              "command": "view:fit-to-window"
+            },
+            {
+              "id": "zhcn.action6-4",
+              "label": "显示网格",
+              "command": "view:show-grid"
+            },
+            {
+              "id": "zhcn.action6-5",
+              "label": "对齐网格",
+              "command": "view:snap-to-grid"
+            },
+            {
+              "id": "zhcn.action6-6",
+              "label": "上一个图",
+              "command": "view:previous-diagram"
+            },
+            {
+              "id": "zhcn.action6-7",
+              "label": "下一个图",
+              "command": "view:next-diagram"
+            },
+            {
+              "id": "zhcn.action6-8",
+              "label": "工具箱",
+              "command": "view:toolbox"
+            },
+            {
+              "id": "zhcn.action6-9",
+              "label": "侧边栏",
+              "command": "view:sidebar"
+            },
+            {
+              "id": "zhcn.action6-10",
+              "label": "导航器",
+              "command": "view:navigator"
+            },
+            {
+              "id": "zhcn.action6-11",
+              "label": "编辑器",
+              "command": "view:editors"
+            },
+            {
+              "id": "zhcn.action6-12",
+              "label": "图表缩略图",
+              "command": "diagram-thumbnails:toggle"
+            },
+            {
+              "id": "zhcn.action6-13",
+              "label": "小地图",
+              "command": "minimap:toggle"
+            },
+            {
+              "id": "zhcn.action6-14",
+              "label": "关系视图",
+              "command": "relationship-view:toggle"
+            }
+          ]
+        },
+        {
+          "id": "zhcn.group7",
+          "label": "工具与帮助",
+          "submenu": [
+            {
+              "id": "zhcn.action7-0",
+              "label": "命令面板…",
+              "command": "view:command-palette"
+            },
+            {
+              "id": "zhcn.action7-1",
+              "label": "标签编辑器…",
+              "command": "model:tag-editor"
+            },
+            {
+              "id": "zhcn.action7-2",
+              "label": "使用 Mermaid 生成图表…",
+              "command": "mermaid:show-mermaid-dialog"
+            },
+            {
+              "id": "zhcn.action7-3",
+              "label": "生成概览图",
+              "command": "diagram-generator:overview"
+            },
+            {
+              "id": "zhcn.action7-4",
+              "label": "生成包结构图",
+              "command": "diagram-generator:package-structure"
+            },
+            {
+              "id": "zhcn.action7-5",
+              "label": "扩展管理器…",
+              "command": "tools:extension-manager"
+            },
+            {
+              "id": "zhcn.action7-6",
+              "label": "使用文档…",
+              "command": "help:documentation"
+            },
+            {
+              "id": "zhcn.action7-7",
+              "label": "关于 StarUML",
+              "command": "help:about"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

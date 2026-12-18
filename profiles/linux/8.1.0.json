@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "version": "8.1.0",
+  "platform": "linux",
+  "status": "supported",
+  "reason": "",
+  "architecture": "x64",
+  "package": {
+    "filename": "staruml_8.1.0_amd64.deb",
+    "url": "https://staruml.io/api/download/releases-v8/staruml_8.1.0_amd64.deb",
+    "sha256": "fb0f4e3d63a48884160551d3e10fc2184e794ec756f17f1a00d7308effff49bb",
+    "size": 37384422
+  },
+  "launchSwitches": [],
+  "configuration": "workspace/linux/8.1.0/sessions/{manual,automated}",
+  "requirements": [
+    "Python >=3.10",
+    "x64 OS",
+    "Ubuntu 24.04 x64 desktop or WSLg",
+    "apt-get, dpkg-deb, fontconfig, GTK3/Vulkan base libraries",
+    "project-local WenQuanYi Micro Hei and Liberation fonts; see profiles/dependencies.json"
+  ],
+  "localization": "Translated resource JSON and helper; some native UI remains English",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "defaultDiagramFont": "WenQuanYi Micro Hei",
+  "defaultTheme": "light",
+  "pdfHeaderFont": "WenQuanYi Micro Hei (project-local Helvetica compatibility alias)",
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

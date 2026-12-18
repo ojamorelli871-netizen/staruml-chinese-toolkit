@@ -1,0 +1,17 @@
+/workspace/
+/downloads/
+/dependencies/
+/dist/
+/tests/package-checks/
+__pycache__/
+*.py[cod]
+*.log
+*.dmp
+*.part
+*.key
+.env
+.env.*
+hosts.yml
+gitconfig
+.DS_Store
+Thumbs.db

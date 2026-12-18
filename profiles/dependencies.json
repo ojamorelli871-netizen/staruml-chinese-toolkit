@@ -1,0 +1,14 @@
+{
+  "linux": {
+    "baseline": "Ubuntu 24.04 x64",
+    "packages": [
+      "libnss3",
+      "libnspr4",
+      "libxkbcommon-x11-0",
+      "libxcb-xkb1",
+      "fonts-wqy-microhei",
+      "fonts-liberation",
+      "fonts-dejavu-core"
+    ]
+  }
+}

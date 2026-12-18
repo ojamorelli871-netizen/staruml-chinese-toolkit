@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "version": "4.1.6",
+  "platform": "windows",
+  "status": "supported",
+  "reason": "",
+  "architecture": "x64",
+  "package": {
+    "filename": "StarUML Setup 4.1.6.exe",
+    "url": "https://staruml.io/api/download/releases-v4/StarUML Setup 4.1.6.exe",
+    "sha256": "dd894019785afc4a49c1b18593ed2e0059ed28b6ce3bf85da0415da59a7a3d6d",
+    "size": 154031368
+  },
+  "launchSwitches": [
+    "--disable-gpu"
+  ],
+  "configuration": "workspace/windows/4.1.6/sessions/{manual,automated}",
+  "requirements": [
+    "Python >=3.10",
+    "x64 OS",
+    "7-Zip (7z.exe and 7z.dll); see FIRST-USE.md",
+    "Windows with Chinese system fonts"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "compatibilityFixes": [
+    "PDF Chinese diagram title uses Unicode-aware canvas text output"
+  ],
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

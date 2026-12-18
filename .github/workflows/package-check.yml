@@ -1,0 +1,16 @@
+name: Package validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build independent packages
+        run: python3 -B tools/build_release.py
+      - name: Validate packaging and reproducibility
+        run: python3 -B tests/test_release.py

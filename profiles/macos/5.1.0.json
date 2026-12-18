@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "5.1.0",
+  "platform": "macos",
+  "status": "blocked",
+  "reason": "缺少 macOS 实机验收及签名兼容验证，目前不提供自动准备/启动。",
+  "architecture": "arm64",
+  "package": {
+    "filename": "StarUML-5.1.0-arm64.dmg",
+    "url": "https://staruml.io/api/download/releases-v5/StarUML-5.1.0-arm64.dmg",
+    "sha256": "9dbdb2a205cdb1a11e296e9aec328f925d002a6037a0fae610fc40c72a36d6ff",
+    "size": 118441983
+  },
+  "launchSwitches": [],
+  "configuration": "workspace/macos/5.1.0/sessions/{manual,automated}",
+  "requirements": [
+    "macOS on matching arm64 hardware",
+    "Native-machine and application-signature compatibility validation required before support",
+    "No automatic installation or launch entry is provided for this platform"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

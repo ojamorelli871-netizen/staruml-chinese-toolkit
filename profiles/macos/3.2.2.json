@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "3.2.2",
+  "platform": "macos",
+  "status": "unsupported",
+  "reason": "V2/V3 未适配当前联合汉化，旧模块检查不等于首次使用通过。",
+  "architecture": "x64",
+  "package": {
+    "filename": "StarUML-3.2.2.dmg",
+    "url": "https://staruml.io/api/download/releases/StarUML-3.2.2.dmg",
+    "sha256": "03c3226c643ecc11385a5bb4e3f853921ede862433a351a665fb86416d75f53f",
+    "size": 94844172
+  },
+  "launchSwitches": [],
+  "configuration": "workspace/macos/3.2.2/sessions/{manual,automated}",
+  "requirements": [
+    "macOS on matching x64 hardware",
+    "Native-machine and application-signature compatibility validation required before support",
+    "No automatic installation or launch entry is provided for this platform"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

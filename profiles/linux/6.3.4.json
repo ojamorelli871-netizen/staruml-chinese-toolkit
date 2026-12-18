@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "version": "6.3.4",
+  "platform": "linux",
+  "status": "supported",
+  "reason": "",
+  "architecture": "x64",
+  "package": {
+    "filename": "StarUML_6.3.4_amd64.deb",
+    "url": "https://staruml.io/api/download/releases-v6/StarUML_6.3.4_amd64.deb",
+    "sha256": "428e6105d565fe90c191f05884d177d4fdd38a2fd5e8873373b04ebda8318f11",
+    "size": 94433584
+  },
+  "launchSwitches": [
+    "--disable-gpu"
+  ],
+  "configuration": "workspace/linux/6.3.4/sessions/{manual,automated}",
+  "requirements": [
+    "Python >=3.10",
+    "x64 OS",
+    "Ubuntu 24.04 x64 desktop or WSLg",
+    "apt-get, dpkg-deb, fontconfig, GTK3/Vulkan base libraries",
+    "project-local WenQuanYi Micro Hei and Liberation fonts; see profiles/dependencies.json"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

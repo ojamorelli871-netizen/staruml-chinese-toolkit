@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "version": "3.2.2",
+  "platform": "windows",
+  "status": "unsupported",
+  "reason": "V2/V3 未适配当前联合汉化，旧模块检查不等于首次使用通过。",
+  "architecture": "x64",
+  "package": {
+    "filename": "StarUML Setup 3.2.2.exe",
+    "url": "https://staruml.io/api/download/releases/StarUML Setup 3.2.2.exe",
+    "sha256": "28efd077473e2a5a921b9b9509a8a5e1e6a6c0225367962ea042b3817ddfad2c",
+    "size": 134483056
+  },
+  "launchSwitches": [
+    "--disable-gpu"
+  ],
+  "configuration": "workspace/windows/3.2.2/sessions/{manual,automated}",
+  "requirements": [
+    "Python >=3.10",
+    "x64 OS",
+    "7-Zip (7z.exe and 7z.dll); see FIRST-USE.md",
+    "Windows with Chinese system fonts"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

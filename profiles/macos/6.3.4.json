@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "6.3.4",
+  "platform": "macos",
+  "status": "blocked",
+  "reason": "缺少 macOS 实机验收及签名兼容验证，目前不提供自动准备/启动。",
+  "architecture": "arm64",
+  "package": {
+    "filename": "StarUML-6.3.4-arm64.dmg",
+    "url": "https://staruml.io/api/download/releases-v6/StarUML-6.3.4-arm64.dmg",
+    "sha256": "91df4902c0923f6f41f24325584435f87297c42cf61ecca01c45eea0e31eac24",
+    "size": 128497447
+  },
+  "launchSwitches": [],
+  "configuration": "workspace/macos/6.3.4/sessions/{manual,automated}",
+  "requirements": [
+    "macOS on matching arm64 hardware",
+    "Native-machine and application-signature compatibility validation required before support",
+    "No automatic installation or launch entry is provided for this platform"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

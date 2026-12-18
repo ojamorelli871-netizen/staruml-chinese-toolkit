@@ -1,0 +1,21 @@
+{
+  "name": "staruml-zh-cn-v8",
+  "title": "StarUML 8 中文助手",
+  "description": "增加中文菜单、中文工具选择器和中英术语查询。保留原有界面。",
+  "homepage": "https://github.com/xxnl1/staruml-zh-cn",
+  "author": {
+    "name": "xxnl1"
+  },
+  "version": "2.0.0",
+  "keywords": [
+    "chinese",
+    "zh-CN",
+    "简体中文"
+  ],
+  "engines": {
+    "staruml": ">=8.0.0 <9.0.0"
+  },
+  "main": "main.js",
+  "order": 9000,
+  "license": "MIT"
+}

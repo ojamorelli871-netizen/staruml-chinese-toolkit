@@ -1,0 +1,16 @@
+{
+  "staruml-zh-cn": {
+    "classic.js": "0112b95a021839c1166093cecf3c5e7260fc8c377422950b0ce0dd4d844bd59c",
+    "LICENSE": "2d76ab2cac112ca4f859f6cc83af574570ace7b6a98e3520a87f581630cae86d",
+    "main.js": "d36c9e074791232d47c7c2a294a78aa36a6e6d085fc55a173f12fda6dd6bf2b8",
+    "package.json": "37df4f59a7d60a4686f1acbef3b4087589d304767435e088eb2ea8bdce666a32",
+    "pdf-header-v4.js": "95917765d3bb6b8f07459d13c0c834ae10d4f62696eb227947efd2c48c2ef055",
+    "zh-CN.json": "add7d83d374583c162616954a264656326dfac3b45e24515f09357f461a6dcb9"
+  },
+  "staruml-zh-cn-v8": {
+    "LICENSE": "2d76ab2cac112ca4f859f6cc83af574570ace7b6a98e3520a87f581630cae86d",
+    "main.js": "7cb89a02ec8e647f8cc18cae4fceeaa7d79cfd6589e58cba2ecb6b5da61a0a43",
+    "menus/chinese.json": "619b1dc7c52acc5b8a89e5d5602a1c5276b29da1f49dcc178282456e905c8bff",
+    "package.json": "da6d35b5e53665811df5f780df2b111e4b494980902622be8c68c4a987b87406"
+  }
+}

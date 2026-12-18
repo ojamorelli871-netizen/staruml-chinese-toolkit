@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "version": "2.8.1",
+  "platform": "windows",
+  "status": "unsupported",
+  "reason": "V2/V3 未适配当前联合汉化，旧模块检查不等于首次使用通过。",
+  "architecture": "x64",
+  "package": {
+    "filename": "StarUML-v2.8.1.msi",
+    "url": "https://staruml.io/api/download/releases-v2/StarUML-v2.8.1.msi",
+    "sha256": "dafa7ae9dcce861b16632824a9b8bb8519aa6628856bcf22fd9317bef51dde97",
+    "size": 50151424
+  },
+  "launchSwitches": [
+    "--disable-gpu"
+  ],
+  "configuration": "workspace/windows/2.8.1/sessions/{manual,automated}",
+  "requirements": [
+    "Python >=3.10",
+    "x64 OS",
+    "7-Zip (7z.exe and 7z.dll); see FIRST-USE.md",
+    "Windows with Chinese system fonts"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

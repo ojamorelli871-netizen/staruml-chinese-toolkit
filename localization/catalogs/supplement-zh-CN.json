@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "revision": "2026-12-17.2",
+  "description": "Only add reviewed interface labels observed in supported StarUML resources. Speculative vocabulary removed after resource audit.",
+  "ui": {}
+}

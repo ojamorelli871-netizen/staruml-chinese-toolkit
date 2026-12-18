@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "version": "8.1.0",
+  "platform": "windows",
+  "status": "blocked",
+  "reason": "Windows V8 尚未确认项目内配置路径方案；暂停启动以避免向 C 盘写入。",
+  "architecture": "x64",
+  "package": {
+    "filename": "StarUML-Setup-8.1.0.exe",
+    "url": "https://staruml.io/api/download/releases-v8/StarUML-Setup-8.1.0.exe",
+    "sha256": "839b1869beff05a3eadd4bbc75db512a68720ff744e014eb13d131ea09e040e4",
+    "size": 28223656
+  },
+  "launchSwitches": [
+    "--disable-gpu"
+  ],
+  "configuration": "workspace/windows/8.1.0/sessions/{manual,automated}",
+  "requirements": [
+    "Python >=3.10",
+    "x64 OS",
+    "7-Zip (7z.exe and 7z.dll); see FIRST-USE.md",
+    "Windows with Chinese system fonts"
+  ],
+  "localization": "Translated resource JSON and helper; some native UI remains English",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

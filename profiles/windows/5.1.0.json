@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "version": "5.1.0",
+  "platform": "windows",
+  "status": "supported",
+  "reason": "",
+  "architecture": "x64",
+  "package": {
+    "filename": "StarUML Setup 5.1.0.exe",
+    "url": "https://staruml.io/api/download/releases-v5/StarUML Setup 5.1.0.exe",
+    "sha256": "eef05ce960fc292f4fa34536cae4a03eeb18ce11dfc091e764ad1c32e30d3243",
+    "size": 170048056
+  },
+  "launchSwitches": [
+    "--disable-gpu"
+  ],
+  "configuration": "workspace/windows/5.1.0/sessions/{manual,automated}",
+  "requirements": [
+    "Python >=3.10",
+    "x64 OS",
+    "7-Zip (7z.exe and 7z.dll); see FIRST-USE.md",
+    "Windows with Chinese system fonts"
+  ],
+  "localization": "Chinese interface extension and helper",
+  "acceptance": {
+    "preparation": "pending-independent-validation",
+    "functionality": "pending-original-authorization-validation",
+    "manual": "pending-user"
+  },
+  "authorization": "Original vendor licensing applies; this bundle provides no license"
+}

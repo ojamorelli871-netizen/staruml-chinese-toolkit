@@ -1,0 +1,571 @@
+{
+  "menu": [
+    {
+      "id": "cnhelper",
+      "label": "中文助手",
+      "submenu": [
+        {
+          "id": "cnhelper.find",
+          "label": "查找中文命令…",
+          "command": "cnhelper:find"
+        },
+        {
+          "id": "cnhelper.tool",
+          "label": "中文工具箱…",
+          "command": "cnhelper:tool"
+        },
+        {
+          "id": "cnhelper.inspect",
+          "label": "选中元素说明…",
+          "command": "cnhelper:inspect"
+        },
+        {
+          "id": "cnhelper.lookup",
+          "label": "中英术语查询…",
+          "command": "cnhelper:lookup"
+        },
+        {
+          "id": "cnhelper.help",
+          "label": "使用说明与许可…",
+          "command": "cnhelper:help"
+        },
+        {
+          "type": "separator"
+        },
+        {
+          "id": "cnhelper.group-6",
+          "label": "文件",
+          "submenu": [
+            {
+              "id": "cnhelper.run-application-new",
+              "label": "新建项目",
+              "command": "cnhelper:run-application-new"
+            },
+            {
+              "id": "cnhelper.run-project-open",
+              "label": "打开项目…",
+              "command": "cnhelper:run-project-open"
+            },
+            {
+              "id": "cnhelper.run-project-save",
+              "label": "保存",
+              "command": "cnhelper:run-project-save"
+            },
+            {
+              "id": "cnhelper.run-project-save-as",
+              "label": "另存为…",
+              "command": "cnhelper:run-project-save-as"
+            },
+            {
+              "id": "cnhelper.run-project-import-fragment",
+              "label": "导入模型片段…",
+              "command": "cnhelper:run-project-import-fragment"
+            },
+            {
+              "id": "cnhelper.run-project-export-fragment",
+              "label": "导出模型片段…",
+              "command": "cnhelper:run-project-export-fragment"
+            },
+            {
+              "id": "cnhelper.run-project-export-staruml-v7",
+              "label": "导出为 StarUML 7（仅 8 版）…",
+              "command": "cnhelper:run-project-export-staruml-v7"
+            },
+            {
+              "id": "cnhelper.run-project-export-image",
+              "label": "导出图片…",
+              "command": "cnhelper:run-project-export-image"
+            },
+            {
+              "id": "cnhelper.run-project-print-to-pdf",
+              "label": "打印为 PDF…",
+              "command": "cnhelper:run-project-print-to-pdf"
+            },
+            {
+              "id": "cnhelper.run-application-preferences",
+              "label": "偏好设置…",
+              "command": "cnhelper:run-application-preferences"
+            }
+          ]
+        },
+        {
+          "id": "cnhelper.group-7",
+          "label": "编辑与查找",
+          "submenu": [
+            {
+              "id": "cnhelper.run-edit-undo",
+              "label": "撤销",
+              "command": "cnhelper:run-edit-undo"
+            },
+            {
+              "id": "cnhelper.run-edit-redo",
+              "label": "重做",
+              "command": "cnhelper:run-edit-redo"
+            },
+            {
+              "id": "cnhelper.run-edit-cut",
+              "label": "剪切",
+              "command": "cnhelper:run-edit-cut"
+            },
+            {
+              "id": "cnhelper.run-edit-copy",
+              "label": "复制",
+              "command": "cnhelper:run-edit-copy"
+            },
+            {
+              "id": "cnhelper.run-edit-paste",
+              "label": "粘贴",
+              "command": "cnhelper:run-edit-paste"
+            },
+            {
+              "id": "cnhelper.run-edit-copy-diagram-as-image",
+              "label": "将图复制为图片",
+              "command": "cnhelper:run-edit-copy-diagram-as-image"
+            },
+            {
+              "id": "cnhelper.run-edit-select-all",
+              "label": "全选",
+              "command": "cnhelper:run-edit-select-all"
+            },
+            {
+              "id": "cnhelper.run-find-find",
+              "label": "查找…",
+              "command": "cnhelper:run-find-find"
+            },
+            {
+              "id": "cnhelper.run-view-quick-find",
+              "label": "快速查找…",
+              "command": "cnhelper:run-view-quick-find"
+            },
+            {
+              "id": "cnhelper.run-edit-select-in-explorer",
+              "label": "在模型浏览器中选中",
+              "command": "cnhelper:run-edit-select-in-explorer"
+            },
+            {
+              "id": "cnhelper.run-edit-select-in-diagram",
+              "label": "在图中选中",
+              "command": "cnhelper:run-edit-select-in-diagram"
+            },
+            {
+              "id": "cnhelper.run-edit-open-sub-diagram",
+              "label": "打开子图",
+              "command": "cnhelper:run-edit-open-sub-diagram"
+            }
+          ]
+        },
+        {
+          "id": "cnhelper.group-8",
+          "label": "添加 UML 图",
+          "submenu": [
+            {
+              "id": "cnhelper.run--UMLClassDiagram",
+              "label": "类图",
+              "command": "cnhelper:run--UMLClassDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLUseCaseDiagram",
+              "label": "用例图",
+              "command": "cnhelper:run--UMLUseCaseDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLSequenceDiagram",
+              "label": "顺序图",
+              "command": "cnhelper:run--UMLSequenceDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLActivityDiagram",
+              "label": "活动图",
+              "command": "cnhelper:run--UMLActivityDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLStatechartDiagram",
+              "label": "状态机图",
+              "command": "cnhelper:run--UMLStatechartDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLPackageDiagram",
+              "label": "包图",
+              "command": "cnhelper:run--UMLPackageDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLObjectDiagram",
+              "label": "对象图",
+              "command": "cnhelper:run--UMLObjectDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLCompositeStructureDiagram",
+              "label": "组合结构图",
+              "command": "cnhelper:run--UMLCompositeStructureDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLComponentDiagram",
+              "label": "组件图",
+              "command": "cnhelper:run--UMLComponentDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLDeploymentDiagram",
+              "label": "部署图",
+              "command": "cnhelper:run--UMLDeploymentDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLCommunicationDiagram",
+              "label": "通信图",
+              "command": "cnhelper:run--UMLCommunicationDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLTimingDiagram",
+              "label": "定时图",
+              "command": "cnhelper:run--UMLTimingDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLInteractionOverviewDiagram",
+              "label": "交互概览图",
+              "command": "cnhelper:run--UMLInteractionOverviewDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLInformationFlowDiagram",
+              "label": "信息流图",
+              "command": "cnhelper:run--UMLInformationFlowDiagram"
+            },
+            {
+              "id": "cnhelper.run--UMLProfileDiagram",
+              "label": "剖面图",
+              "command": "cnhelper:run--UMLProfileDiagram"
+            }
+          ]
+        },
+        {
+          "id": "cnhelper.group-9",
+          "label": "添加其他图",
+          "submenu": [
+            {
+              "id": "cnhelper.run--ERDDiagram",
+              "label": "实体关系图",
+              "command": "cnhelper:run--ERDDiagram"
+            },
+            {
+              "id": "cnhelper.run--FCFlowchartDiagram",
+              "label": "流程图",
+              "command": "cnhelper:run--FCFlowchartDiagram"
+            },
+            {
+              "id": "cnhelper.run--DFDDiagram",
+              "label": "数据流图",
+              "command": "cnhelper:run--DFDDiagram"
+            },
+            {
+              "id": "cnhelper.run--MMMindmapDiagram",
+              "label": "思维导图",
+              "command": "cnhelper:run--MMMindmapDiagram"
+            },
+            {
+              "id": "cnhelper.run--BPMNDiagram",
+              "label": "BPMN 图",
+              "command": "cnhelper:run--BPMNDiagram"
+            },
+            {
+              "id": "cnhelper.run--C4Diagram",
+              "label": "C4 图",
+              "command": "cnhelper:run--C4Diagram"
+            },
+            {
+              "id": "cnhelper.run--SysMLRequirementDiagram",
+              "label": "需求图",
+              "command": "cnhelper:run--SysMLRequirementDiagram"
+            },
+            {
+              "id": "cnhelper.run--SysMLBlockDefinitionDiagram",
+              "label": "块定义图",
+              "command": "cnhelper:run--SysMLBlockDefinitionDiagram"
+            },
+            {
+              "id": "cnhelper.run--SysMLInternalBlockDiagram",
+              "label": "内部块图",
+              "command": "cnhelper:run--SysMLInternalBlockDiagram"
+            },
+            {
+              "id": "cnhelper.run--SysMLParametricDiagram",
+              "label": "参数图",
+              "command": "cnhelper:run--SysMLParametricDiagram"
+            }
+          ]
+        },
+        {
+          "id": "cnhelper.group-10",
+          "label": "格式",
+          "submenu": [
+            {
+              "id": "cnhelper.run-format-font",
+              "label": "字体…",
+              "command": "cnhelper:run-format-font"
+            },
+            {
+              "id": "cnhelper.run-format-fill-color",
+              "label": "填充颜色…",
+              "command": "cnhelper:run-format-fill-color"
+            },
+            {
+              "id": "cnhelper.run-format-line-color",
+              "label": "线条颜色…",
+              "command": "cnhelper:run-format-line-color"
+            },
+            {
+              "id": "cnhelper.run-format-linestyle-rectilinear",
+              "label": "直角折线",
+              "command": "cnhelper:run-format-linestyle-rectilinear"
+            },
+            {
+              "id": "cnhelper.run-format-linestyle-oblique",
+              "label": "斜线",
+              "command": "cnhelper:run-format-linestyle-oblique"
+            },
+            {
+              "id": "cnhelper.run-format-linestyle-roundrect",
+              "label": "圆角折线",
+              "command": "cnhelper:run-format-linestyle-roundrect"
+            },
+            {
+              "id": "cnhelper.run-format-linestyle-curve",
+              "label": "曲线",
+              "command": "cnhelper:run-format-linestyle-curve"
+            },
+            {
+              "id": "cnhelper.run-format-auto-resize",
+              "label": "自动调整大小",
+              "command": "cnhelper:run-format-auto-resize"
+            },
+            {
+              "id": "cnhelper.run-format-show-shadow",
+              "label": "显示阴影",
+              "command": "cnhelper:run-format-show-shadow"
+            },
+            {
+              "id": "cnhelper.run-format-word-wrap",
+              "label": "自动换行",
+              "command": "cnhelper:run-format-word-wrap"
+            },
+            {
+              "id": "cnhelper.run-format-show-visibility",
+              "label": "显示可见性",
+              "command": "cnhelper:run-format-show-visibility"
+            },
+            {
+              "id": "cnhelper.run-format-show-type",
+              "label": "显示类型",
+              "command": "cnhelper:run-format-show-type"
+            },
+            {
+              "id": "cnhelper.run-format-show-multiplicity",
+              "label": "显示多重性",
+              "command": "cnhelper:run-format-show-multiplicity"
+            },
+            {
+              "id": "cnhelper.run-format-show-operation-signature",
+              "label": "显示操作签名",
+              "command": "cnhelper:run-format-show-operation-signature"
+            }
+          ]
+        },
+        {
+          "id": "cnhelper.group-11",
+          "label": "对齐与布局",
+          "submenu": [
+            {
+              "id": "cnhelper.run-alignment-bring-to-front",
+              "label": "置于顶层",
+              "command": "cnhelper:run-alignment-bring-to-front"
+            },
+            {
+              "id": "cnhelper.run-alignment-send-to-back",
+              "label": "置于底层",
+              "command": "cnhelper:run-alignment-send-to-back"
+            },
+            {
+              "id": "cnhelper.run-alignment-align-left",
+              "label": "左对齐",
+              "command": "cnhelper:run-alignment-align-left"
+            },
+            {
+              "id": "cnhelper.run-alignment-align-center",
+              "label": "水平居中",
+              "command": "cnhelper:run-alignment-align-center"
+            },
+            {
+              "id": "cnhelper.run-alignment-align-right",
+              "label": "右对齐",
+              "command": "cnhelper:run-alignment-align-right"
+            },
+            {
+              "id": "cnhelper.run-alignment-align-top",
+              "label": "顶端对齐",
+              "command": "cnhelper:run-alignment-align-top"
+            },
+            {
+              "id": "cnhelper.run-alignment-align-middle",
+              "label": "垂直居中",
+              "command": "cnhelper:run-alignment-align-middle"
+            },
+            {
+              "id": "cnhelper.run-alignment-align-bottom",
+              "label": "底端对齐",
+              "command": "cnhelper:run-alignment-align-bottom"
+            },
+            {
+              "id": "cnhelper.run-alignment-space-equally-horizontally",
+              "label": "水平等间距",
+              "command": "cnhelper:run-alignment-space-equally-horizontally"
+            },
+            {
+              "id": "cnhelper.run-alignment-space-equally-vertically",
+              "label": "垂直等间距",
+              "command": "cnhelper:run-alignment-space-equally-vertically"
+            },
+            {
+              "id": "cnhelper.run-diagram-layout-auto",
+              "label": "自动布局",
+              "command": "cnhelper:run-diagram-layout-auto"
+            },
+            {
+              "id": "cnhelper.run-diagram-layout-top-bottom",
+              "label": "从上到下",
+              "command": "cnhelper:run-diagram-layout-top-bottom"
+            },
+            {
+              "id": "cnhelper.run-diagram-layout-left-right",
+              "label": "从左到右",
+              "command": "cnhelper:run-diagram-layout-left-right"
+            }
+          ]
+        },
+        {
+          "id": "cnhelper.group-12",
+          "label": "视图",
+          "submenu": [
+            {
+              "id": "cnhelper.run-view-zoom-in",
+              "label": "放大",
+              "command": "cnhelper:run-view-zoom-in"
+            },
+            {
+              "id": "cnhelper.run-view-zoom-out",
+              "label": "缩小",
+              "command": "cnhelper:run-view-zoom-out"
+            },
+            {
+              "id": "cnhelper.run-view-actual-size",
+              "label": "实际大小",
+              "command": "cnhelper:run-view-actual-size"
+            },
+            {
+              "id": "cnhelper.run-view-fit-to-window",
+              "label": "适应窗口",
+              "command": "cnhelper:run-view-fit-to-window"
+            },
+            {
+              "id": "cnhelper.run-view-show-grid",
+              "label": "显示网格",
+              "command": "cnhelper:run-view-show-grid"
+            },
+            {
+              "id": "cnhelper.run-view-snap-to-grid",
+              "label": "对齐网格",
+              "command": "cnhelper:run-view-snap-to-grid"
+            },
+            {
+              "id": "cnhelper.run-view-previous-diagram",
+              "label": "上一个图",
+              "command": "cnhelper:run-view-previous-diagram"
+            },
+            {
+              "id": "cnhelper.run-view-next-diagram",
+              "label": "下一个图",
+              "command": "cnhelper:run-view-next-diagram"
+            },
+            {
+              "id": "cnhelper.run-view-toolbox",
+              "label": "工具箱",
+              "command": "cnhelper:run-view-toolbox"
+            },
+            {
+              "id": "cnhelper.run-view-sidebar",
+              "label": "侧边栏",
+              "command": "cnhelper:run-view-sidebar"
+            },
+            {
+              "id": "cnhelper.run-view-navigator",
+              "label": "导航器",
+              "command": "cnhelper:run-view-navigator"
+            },
+            {
+              "id": "cnhelper.run-view-editors",
+              "label": "编辑器",
+              "command": "cnhelper:run-view-editors"
+            },
+            {
+              "id": "cnhelper.run-diagram-thumbnails-toggle",
+              "label": "图表缩略图",
+              "command": "cnhelper:run-diagram-thumbnails-toggle"
+            },
+            {
+              "id": "cnhelper.run-minimap-toggle",
+              "label": "小地图",
+              "command": "cnhelper:run-minimap-toggle"
+            },
+            {
+              "id": "cnhelper.run-relationship-view-toggle",
+              "label": "关系视图",
+              "command": "cnhelper:run-relationship-view-toggle"
+            }
+          ]
+        },
+        {
+          "id": "cnhelper.group-13",
+          "label": "工具与帮助",
+          "submenu": [
+            {
+              "id": "cnhelper.run-view-command-palette",
+              "label": "命令面板…",
+              "command": "cnhelper:run-view-command-palette"
+            },
+            {
+              "id": "cnhelper.run-model-tag-editor",
+              "label": "标签编辑器…",
+              "command": "cnhelper:run-model-tag-editor"
+            },
+            {
+              "id": "cnhelper.run-mermaid-show-mermaid-dialog",
+              "label": "使用 Mermaid 生成图表…",
+              "command": "cnhelper:run-mermaid-show-mermaid-dialog"
+            },
+            {
+              "id": "cnhelper.run-diagram-generator-overview",
+              "label": "生成概览图",
+              "command": "cnhelper:run-diagram-generator-overview"
+            },
+            {
+              "id": "cnhelper.run-diagram-generator-package-structure",
+              "label": "生成包结构图",
+              "command": "cnhelper:run-diagram-generator-package-structure"
+            },
+            {
+              "id": "cnhelper.run-tools-extension-manager",
+              "label": "扩展管理器…",
+              "command": "cnhelper:run-tools-extension-manager"
+            },
+            {
+              "id": "cnhelper.run-help-documentation",
+              "label": "使用文档…",
+              "command": "cnhelper:run-help-documentation"
+            },
+            {
+              "id": "cnhelper.run-help-about",
+              "label": "关于 StarUML",
+              "command": "cnhelper:run-help-about"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
