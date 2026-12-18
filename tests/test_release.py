@@ -33,7 +33,7 @@ def main():
             for name, data in files.items():
                 if name.endswith('.py'):
                     ast.parse(data, filename=name)
-            if asset['kind'] != 'source':
+            if asset['kind'] not in ('source', 'localization-adapter'):
                 profile_name = 'profiles/' + asset['platform'] + '/' + asset['version'] + '.json'
                 spec = json.loads(files[profile_name])
                 assert spec['architecture'] == asset['architecture']
@@ -59,6 +59,19 @@ def main():
                     for other in index['assets']:
                         assert build.sha((folder / 'dist' / other['filename']).read_bytes()) == other['sha256']
                     rows.append({'filename': path.name, 'kind': 'source', 'passed': True, 'independentRebuildIdentical': True})
+                    continue
+                if asset['kind'] == 'localization-adapter':
+                    assert json.loads(files['bundle.json'])['updatesStarUML'] is False
+                    assert 'tools/localization_update.py' in names
+                    assert '匹配新版汉化.cmd' in names
+                    assert 'match-updated-localization.sh' in names
+                    assert not any(n.startswith(('profiles/', 'workspace/', 'dist/')) for n in names)
+                    code, detail = run('-m', 'unittest', 'discover', '-s', 'tests',
+                                       '-p', 'test_localization_update.py', '-v')
+                    assert code == 0, detail
+                    rows.append({'filename': path.name, 'kind': 'localization-adapter',
+                                 'passed': True, 'updatesStarUML': False,
+                                 'manualAcceptance': 'required-per-fingerprint'})
                     continue
                 profiles = [n for n in names if n.startswith('profiles/') and n != 'profiles/dependencies.json']
                 assert profiles == ['profiles/' + asset['platform'] + '/' + asset['version'] + '.json']

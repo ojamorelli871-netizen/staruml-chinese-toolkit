@@ -16,7 +16,13 @@ RUNTIME = ['tools/user_setup.py', 'tools/bundle_entry.py', 'tools/install_chines
            'tools/make_export_font.py', 'tests/fixture.mdj', 'tests/first_use_runtime.py',
            'tests/combined_model_workflow.js', 'tests/expanded_model_workflow.js',
            'tests/expanded_classic_extension.js']
-SOURCE = ['.gitignore', '.gitattributes', 'tools/build_release.py', 'tests/test_release.py']
+UPDATE_RUNTIME = ['tools/localization_update.py', '匹配新版汉化.cmd',
+                  'match-updated-localization.sh']
+UPDATE_CATALOGS = [
+    'localization/catalogs/supplement-zh-CN.json',
+    'localization/original-interface/StarUML-ZH-CN/staruml-zh-cn/zh-CN.json']
+SOURCE = ['.gitignore', '.gitattributes', 'tools/build_release.py', 'tests/test_release.py',
+          'tests/test_localization_update.py']
 FORBIDDEN = {'.exe', '.dll', '.asar', '.deb', '.dmg', '.ttf', '.ttc', '.so', '.key', '.pyc', '.log'}
 
 
@@ -151,12 +157,24 @@ def main():
         filename = 'staruml-' + spec['version'] + '-' + spec['platform'] + '-' + spec['architecture'] + '-' + kind + '.zip'
         assets.append(dict(archive(output / filename, files), platform=spec['platform'], version=spec['version'],
                            architecture=spec['architecture'], kind=kind, status=spec['status'], reason=spec['reason']))
+    update_files = dict(docs)
+    update_files.update({name: read(name) for name in UPDATE_RUNTIME + UPDATE_CATALOGS})
+    update_files['tests/test_localization_update.py'] = read('tests/test_localization_update.py')
+    update_files['bundle.json'] = encoded({
+        'schema': 1, 'kind': 'localization-adapter', 'platforms': ['windows', 'linux'],
+        'resourceFamily': 'v8-json', 'updatesStarUML': False,
+        'manualAcceptance': 'required-per-fingerprint'})
+    assets.append(dict(archive(output / 'staruml-v8-localization-adapter.zip', update_files),
+                       kind='localization-adapter', platform='windows-linux', version='v8-json',
+                       architecture='any', status='supported',
+                       reason='User-selected V8 resource matching; does not update StarUML'))
     source = dict(docs, **runtime)
     source.update({n: read(n) for n in SOURCE})
+    source.update({n: read(n) for n in UPDATE_RUNTIME})
     source.update(tree('profiles'))
     source.update(tree('.github'))
     assets.append(dict(archive(output / 'staruml-repository-source.zip', source), kind='source'))
-    (output / 'release-index.json').write_bytes(encoded({'schema': 1, 'version': '0.1.0-rc.1',
+    (output / 'release-index.json').write_bytes(encoded({'schema': 1, 'version': '0.2.0-rc.1',
         'authorization': 'vendor-original', 'manualAcceptance': 'pending-user', 'assets': assets}))
     (output / 'SHA256SUMS.txt').write_text(''.join(a['sha256'] + '  ' + a['filename'] + '\n' for a in assets), encoding='utf-8')
     print(json.dumps({'assets': len(assets), 'sourceFiles': len(source), 'bytes': sum(a['bytes'] for a in assets)}))
